@@ -1,0 +1,13 @@
+{
+    "geode": "6.2.0",
+    "gd": { "win": "2.2091", "android": "2.2091" },
+    "id": "nigthmare.ia-editor",
+    "name": "IA Editor",
+    "version": "v1.0.0",
+    "developer": "nightmare",
+    "description": "Una IA dentro del editor",
+    "settings": {
+        "api-key": { "type": "string", "name": "API key de Groq", "default": "" },
+        "prompt": { "type": "string", "name": "Peticion", "default": "Layout de cubo facil" }
+    }
+}
